@@ -23,9 +23,9 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://reidmarker.com'),
-  title: 'Reid Marker | Official Memorial & Legacy',
+  title: 'Reid Wesley Marker | Official Memorial Website',
   description:
-    'The official memorial website for SPC Reid Wesley Marker. Celebrating his life, United States Army Military Police service, and legacy. Learn how to support the Sherando High School scholarship fund.',
+    'Official memorial for SPC Reid Wesley Marker (2005–2025), U.S. Army Military Police. His life, service, photos, and the Sherando High School scholarship fund.',
   alternates: {
     canonical: 'https://reidmarker.com',
   },
@@ -34,13 +34,19 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: 'profile',
-    title: 'Reid Marker | Official Memorial & Legacy',
+    title: 'Reid Wesley Marker | Official Memorial Website',
     description:
-      'The official memorial website for SPC Reid Wesley Marker. Celebrating his life, United States Army Military Police service, and legacy. Learn how to support the Sherando High School scholarship fund.',
+      'Official memorial for SPC Reid Wesley Marker (2005–2025), U.S. Army Military Police. His life, service, photos, and the Sherando High School scholarship fund.',
     url: 'https://reidmarker.com',
     siteName: 'Reid Marker Memorial',
     firstName: 'Reid',
     lastName: 'Marker',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Reid Wesley Marker | Official Memorial Website',
+    description:
+      'Official memorial for SPC Reid Wesley Marker (2005–2025), U.S. Army Military Police. His life, service, photos, and the Sherando High School scholarship fund.',
   },
 }
 
