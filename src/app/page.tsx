@@ -10,12 +10,15 @@ import FooterSection from '@/components/sections/FooterSection'
 import { getAllMedia, getMediaStats, getFriendMedia } from '@/lib/media'
 
 export const metadata: Metadata = {
-  title: 'Reid Marker | Official Memorial & Legacy',
+  title: 'Reid Wesley Marker | Official Memorial Website',
   description:
-    'The official memorial website for SPC Reid Wesley Marker. Celebrating his life, United States Army Military Police service, and legacy. Learn how to support the Sherando High School scholarship fund.',
+    'Official memorial for SPC Reid Wesley Marker (2005–2025), U.S. Army Military Police. His life, service, photos, and the Sherando High School scholarship fund.',
   keywords: [
     'Reid Marker',
+    'Reid Wesley Marker',
     'SPC Reid Marker',
+    'Reid Marker memorial',
+    'Reid Marker obituary',
     'Isabella Keeton driver',
     'Isabella Keeton Orleans NY',
     'October 26 2025 accident',
