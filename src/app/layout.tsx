@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import { Cormorant_Garamond, Inter } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
+import Script from 'next/script'
 import './globals.css'
 
 // Self-hosted at build time and preloaded, so there is no blocking round trip
@@ -121,6 +122,10 @@ export default function RootLayout({
         />
         {children}
         <Analytics debug={false} />
+        <Script
+          src="https://chat.masonmarker.com/site-track.js"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   )
