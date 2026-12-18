@@ -219,12 +219,6 @@ export default function LifeSection({ friendMedia }: LifeSectionProps) {
                   Full Article
                 </a>
               </p>
-              <p className="text-forest-600 leading-relaxed mb-6">
-                According to the New York State Police, the 2005 Honda Accord
-                was operated by Isabella M. Keeton, 18, of La Fargeville, New
-                York, when it left Middle Road in the Town of Orleans and
-                struck a tree.
-              </p>
               <p className="text-forest-700 leading-relaxed text-lg mb-6">
                 In an instant, the world lost a bright light, a son, a brother,
                 a soldier, and a friend who touched countless lives with his
