@@ -9,6 +9,7 @@ export interface LightboxItem {
   id: string | number
   src?: string
   label?: string
+  alt?: string
   type?: 'photo' | 'video'
 }
 
@@ -130,7 +131,7 @@ export default function Lightbox({ items, selectedId, onClose, onSelect }: Light
                   <Image
                     key={current.src}
                     src={current.src}
-                    alt={current.label || ''}
+                    alt={current.alt || current.label || ''}
                     fill
                     // Full-bleed on phones, capped by the container on desktop.
                     sizes="(min-width: 1024px) 80vw, 100vw"

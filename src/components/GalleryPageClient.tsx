@@ -66,7 +66,7 @@ export default function GalleryPageClient({ media, photoCount, videoCount }: Gal
             <h1
               className="text-4xl md:text-5xl lg:text-6xl font-serif text-warmstone-100 mb-4"
             >
-              Complete Gallery
+              Reid Marker Memorial Gallery
             </h1>
             <p className="text-warmstone-300 text-lg max-w-2xl mx-auto">
               Browse through all the photos and videos that capture Reid&apos;s life, adventures, 
@@ -176,6 +176,7 @@ export default function GalleryPageClient({ media, photoCount, videoCount }: Gal
                       <MediaPlaceholder
                         aspectRatio="square"
                         label={item.label}
+                        alt={item.alt}
                         type={item.type}
                         src={item.src}
                         sizes="(min-width: 1280px) 20vw, (min-width: 1024px) 25vw, (min-width: 768px) 33vw, 50vw"

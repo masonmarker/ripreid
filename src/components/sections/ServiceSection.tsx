@@ -57,27 +57,30 @@ export default function ServiceSection() {
           <AnimatedSection delay={0.2}>
             <div className="grid grid-cols-2 gap-4">
               <div className="col-span-2 cursor-pointer group" onClick={() => setSelectedImage(1)}>
-                <MediaPlaceholder 
-                  aspectRatio="tall" 
-                  label="In Uniform" 
-                  src="/pictures/service/reid_military_main.jpeg" 
-                  
+                <MediaPlaceholder
+                  aspectRatio="tall"
+                  label="In Uniform"
+                  alt="SPC Reid Marker in his U.S. Army uniform"
+                  src="/pictures/service/reid_military_main.jpeg"
+
                 />
               </div>
               <div className="cursor-pointer group" onClick={() => setSelectedImage(2)}>
-                <MediaPlaceholder 
-                  aspectRatio="square" 
-                  label="Service" 
-                  src="/pictures/service/img_7629.png" 
-                  
+                <MediaPlaceholder
+                  aspectRatio="square"
+                  label="Service"
+                  alt="Reid Marker during his U.S. Army service"
+                  src="/pictures/service/img_7629.png"
+
                 />
               </div>
               <div className="cursor-pointer group" onClick={() => setSelectedImage(3)}>
-                <MediaPlaceholder 
-                  aspectRatio="square" 
-                  label="Deployment" 
-                  src="/pictures/service/img_7632.png" 
-                  
+                <MediaPlaceholder
+                  aspectRatio="square"
+                  label="Deployment"
+                  alt="Reid Marker during his U.S. Army service"
+                  src="/pictures/service/img_7632.png"
+
                 />
               </div>
             </div>

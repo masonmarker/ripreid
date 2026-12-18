@@ -84,13 +84,13 @@ export default function LegacySection() {
             </div>
             <div className="grid grid-cols-2 gap-4">
               <div className="cursor-pointer group" onClick={() => setSelectedImage(1)}>
-                <MediaPlaceholder aspectRatio="square" label="With Parents" src="/pictures/family/img_0929.jpg" />
+                <MediaPlaceholder aspectRatio="square" label="With Parents" alt="Reid Marker with his parents David and Brooke" src="/pictures/family/img_0929.jpg" />
               </div>
               <div className="cursor-pointer group" onClick={() => setSelectedImage(2)}>
-                <MediaPlaceholder aspectRatio="square" label="Brothers" src="/pictures/family/brothers.jpg" />
+                <MediaPlaceholder aspectRatio="square" label="Brothers" alt="Reid Marker with his brothers Mason and Langdon" src="/pictures/family/brothers.jpg" />
               </div>
               <div className="cursor-pointer group col-span-2" onClick={() => setSelectedImage(3)}>
-                <MediaPlaceholder aspectRatio="landscape" label="Extended Family" src="/pictures/family/04cf8b0f-f717-4ca2-839e-ef229588990b.jpg" />
+                <MediaPlaceholder aspectRatio="landscape" label="Extended Family" alt="Reid Marker with his extended family" src="/pictures/family/04cf8b0f-f717-4ca2-839e-ef229588990b.jpg" />
               </div>
             </div>
           </div>

@@ -43,7 +43,7 @@ export default function HeroSection() {
               aspectRatio="square"
               label="Reid in uniform"
               src="/pictures/service/IMG_2957.png"
-              alt="SPC Reid Marker in uniform"
+              alt="SPC Reid Marker in his U.S. Army uniform"
               sizes="384px"
               quality={90}
               priority
@@ -70,9 +70,9 @@ export default function HeroSection() {
           className="reveal flex items-center justify-center gap-4 text-warmstone-200 mb-8"
           style={{ '--reveal-delay': '650ms' } as React.CSSProperties}
         >
-          <span className="text-lg md:text-xl font-light">2005</span>
+          <time dateTime="2005" className="text-lg md:text-xl font-light">2005</time>
           <span className="w-12 h-px bg-warmstone-400" />
-          <span className="text-lg md:text-xl font-light">2025</span>
+          <time dateTime="2025-10-26" className="text-lg md:text-xl font-light">2025</time>
         </div>
 
         <p

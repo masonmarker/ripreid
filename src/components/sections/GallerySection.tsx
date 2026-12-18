@@ -165,6 +165,7 @@ export default function GallerySection({ media, mediaCount = 0 }: GallerySection
                     <MediaPlaceholder
                       aspectRatio="square"
                       label={item.label}
+                      alt={item.alt}
                       type={item.type}
                       src={item.src}
                       sizes="(min-width: 1024px) 25vw, (min-width: 768px) 33vw, 50vw"

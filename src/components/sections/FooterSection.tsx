@@ -29,7 +29,35 @@ export default function FooterSection() {
           {/* <p className="text-warmstone-500 text-sm">
             Forever loved. Never forgotten.
           </p> */}
-          
+
+          {/* Crawlable "about" block: names Reid fully and describes the site
+              for search engines and first-time visitors. */}
+          <div className="max-w-2xl mx-auto mt-10">
+            <h4 className="text-warmstone-300 text-sm tracking-[0.2em] uppercase font-medium mb-3">
+              About this memorial
+            </h4>
+            <p className="text-warmstone-400 text-sm leading-relaxed">
+              reidmarker.com is the official memorial website for SPC Reid
+              Wesley Marker (2005&ndash;2025), created by his family in loving
+              memory of his life, his United States Army service, and his
+              legacy. Read his story on the{' '}
+              <a
+                href="/"
+                className="text-warmstone-300 underline hover:text-warmstone-100 transition-colors"
+              >
+                memorial homepage
+              </a>{' '}
+              and browse his photos and videos in the{' '}
+              <a
+                href="/gallery"
+                className="text-warmstone-300 underline hover:text-warmstone-100 transition-colors"
+              >
+                memorial gallery
+              </a>
+              .
+            </p>
+          </div>
+
           <div className="mt-12 pt-8 border-t border-warmstone-700/50">
             <p className="text-warmstone-500 text-xs">
               Created with love by Reid&apos;s brother, Mason

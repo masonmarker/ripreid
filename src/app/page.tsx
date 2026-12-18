@@ -16,9 +16,15 @@ export const metadata: Metadata = {
   keywords: [
     'Reid Marker',
     'Reid Wesley Marker',
+    'Reid W. Marker',
     'SPC Reid Marker',
     'Reid Marker memorial',
+    'Reid Marker official memorial website',
     'Reid Marker obituary',
+    'Reid Marker Arlington National Cemetery',
+    'Reid Marker Sherando High School',
+    'Reid Marker Fort Drum',
+    'in loving memory Reid Marker',
     'Isabella Keeton driver',
     'Isabella Keeton Orleans NY',
     'October 26 2025 accident',
@@ -76,12 +82,15 @@ export default function Home() {
         }}
       />
       <Navigation photoCount={photos} videoCount={videos} />
-      <HeroSection />
-      <LifeSection friendMedia={friends[0]} />
-      <ServiceSection />
-      <PassionsSection />
-      <GallerySection media={media} mediaCount={total} />
-      <LegacySection />
+      {/* The memorial itself is a single article; the footer stays outside it. */}
+      <article>
+        <HeroSection />
+        <LifeSection friendMedia={friends[0]} />
+        <ServiceSection />
+        <PassionsSection />
+        <GallerySection media={media} mediaCount={total} />
+        <LegacySection />
+      </article>
       <FooterSection />
     </main>
   )

@@ -30,6 +30,16 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://reidmarker.com',
   },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
   verification: {
     google: 'a7jYhPvm4zVKzOhwbNnUg6ZcjsXwnH0AVRbWEWDw1_8',
   },
@@ -51,35 +61,75 @@ export const metadata: Metadata = {
   },
 }
 
-// Person + AboutPage JSON-LD, emitted into the document head so crawlers get
-// the entity graph (and its sameAs corroborating sources) in the initial HTML.
+// Person + WebSite + AboutPage JSON-LD, emitted into the document so crawlers
+// get the entity graph (and its sameAs corroborating sources) in the initial
+// HTML. All three nodes carry distinct fragment @ids so parsers can link them
+// instead of merging them into one.
 const entitySchema = {
   '@context': 'https://schema.org',
   '@graph': [
     {
       '@type': 'Person',
-      '@id': 'https://reidmarker.com',
+      '@id': 'https://reidmarker.com/#reid',
       name: 'Reid Wesley Marker',
+      alternateName: [
+        'Reid Marker',
+        'Reid W. Marker',
+        'Reid W Marker',
+        'SPC Reid Marker',
+        'SPC Reid Wesley Marker',
+      ],
       givenName: 'Reid',
       additionalName: 'Wesley',
       familyName: 'Marker',
+      url: 'https://reidmarker.com',
+      image: 'https://reidmarker.com/pictures/service/IMG_2957.png',
       birthDate: '2005',
       deathDate: '2025-10-26',
       birthPlace: {
         '@type': 'Place',
         name: 'Winchester, Virginia',
       },
+      deathPlace: {
+        '@type': 'Place',
+        name: 'Town of Orleans, Jefferson County, New York',
+      },
+      nationality: {
+        '@type': 'Country',
+        name: 'United States',
+      },
+      description:
+        'SPC Reid Wesley Marker (2005-2025), U.S. Army Military Police Officer stationed at Fort Drum, NY from 2023 to 2025. He was laid to rest with full military honors at Arlington National Cemetery, section 36:804.',
+      jobTitle: 'SPC U.S. Army Military Police Officer',
+      memberOf: [
+        {
+          '@type': 'Organization',
+          name: 'United States Army',
+        },
+        {
+          '@type': 'Organization',
+          name: 'U.S. Army Military Police Corps',
+        },
+      ],
       alumniOf: {
         '@type': 'EducationalOrganization',
-        name: 'Sherando High School',
+        name: 'Sherando High School, Class of 2023',
       },
-      knowsAbout: ['United States Army', 'Military Police Corps'],
+      award: 'Order of Marechaussee Steel Award',
       hasCredential: {
         '@type': 'EducationalOccupationalCredential',
         name: 'Order of Marechaussee Steel Award',
       },
-      jobTitle: 'SPC Military Police Officer / Pending Military Police Investigator',
+      parent: [
+        { '@type': 'Person', name: 'David Edward Marker' },
+        { '@type': 'Person', name: 'Brooke Nicole Blackwell' },
+      ],
+      sibling: [
+        { '@type': 'Person', name: 'Mason David Marker' },
+        { '@type': 'Person', name: 'Langdon Blackwell Marker' },
+      ],
       sameAs: [
+        'https://troopers.ny.gov/news/state-police-investigate-fatal-motor-vehicle-crash-jefferson-county',
         'https://www.nny360.com/top_stories/passenger-from-virginia-dies-in-jefferson-county-crash/article_0b233acb-6bcb-5a5b-a8db-d9811e00ef8a.html',
         'https://www.informnny.com/abc50-now/virginia-man-fatally-injured-in-orleans-crash/',
         'https://www.wwnytv.com/2025/10/27/town-orleans-crash-claims-life-virginia-man/',
@@ -90,11 +140,22 @@ const entitySchema = {
       ],
     },
     {
+      '@type': 'WebSite',
+      '@id': 'https://reidmarker.com/#website',
+      url: 'https://reidmarker.com',
+      name: 'Reid Marker Memorial',
+      alternateName: 'Official Memorial Website of Reid Wesley Marker',
+      inLanguage: 'en',
+      about: { '@id': 'https://reidmarker.com/#reid' },
+    },
+    {
       '@type': 'AboutPage',
-      '@id': 'https://reidmarker.com',
+      '@id': 'https://reidmarker.com/#about',
       url: 'https://reidmarker.com',
       name: 'Reid Marker - Official Memorial Website',
-      about: { '@id': 'https://reidmarker.com' },
+      isPartOf: { '@id': 'https://reidmarker.com/#website' },
+      about: { '@id': 'https://reidmarker.com/#reid' },
+      mainEntity: { '@id': 'https://reidmarker.com/#reid' },
       description:
         'The official dedicated legacy platform and repository of records honoring the life, service, and memory of Reid Wesley Marker.',
     },

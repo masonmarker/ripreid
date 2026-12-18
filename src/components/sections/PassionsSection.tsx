@@ -79,6 +79,7 @@ export default function PassionsSection() {
               <MediaPlaceholder
                 aspectRatio="portrait"
                 label="Fishing Trip"
+                alt="Reid Marker on a fishing trip"
                 src="/pictures/adventures/fishing_trip.png"
                 className="h-full min-h-[300px]"
                 sizes="(min-width: 1024px) 66vw, 100vw"
@@ -91,6 +92,7 @@ export default function PassionsSection() {
                 <MediaPlaceholder
                   aspectRatio="portrait"
                   label="Hunting"
+                  alt="Reid Marker hunting"
                   src="/pictures/adventures/hunting.png"
                   className="h-full"
                   sizes="(min-width: 1024px) 33vw, 100vw"
@@ -100,6 +102,7 @@ export default function PassionsSection() {
                 <MediaPlaceholder
                   aspectRatio="portrait"
                   label="Truck"
+                  alt="Reid Marker with a truck"
                   src="/pictures/service/img_8332.png"
                   className="h-full"
                   sizes="(min-width: 1024px) 33vw, 100vw"
@@ -112,17 +115,17 @@ export default function PassionsSection() {
         <div className="grid md:grid-cols-3 gap-6 mb-20">
           <AnimatedSection delay={0.2}>
             <div className="cursor-pointer group" onClick={() => setSelectedImage(4)}>
-              <MediaPlaceholder aspectRatio="square" label="Dirt Bike" src="/pictures/adventures/img_8748.png" />
+              <MediaPlaceholder aspectRatio="square" label="Dirt Bike" alt="Reid Marker on a dirt bike" src="/pictures/adventures/img_8748.png" />
             </div>
           </AnimatedSection>
           <AnimatedSection delay={0.3}>
             <div className="cursor-pointer group" onClick={() => setSelectedImage(5)}>
-              <MediaPlaceholder aspectRatio="square" label="Bonfire" src="/videos/adventures/82a4be7b-9559-4fb9-91b3-3a31a1c239b7.mp4" type="video" />
+              <MediaPlaceholder aspectRatio="square" label="Bonfire" alt="Video of a bonfire, one of Reid Marker's favorite pastimes" src="/videos/adventures/82a4be7b-9559-4fb9-91b3-3a31a1c239b7.mp4" type="video" />
             </div>
           </AnimatedSection>
           <AnimatedSection delay={0.4}>
             <div className="cursor-pointer group" onClick={() => setSelectedImage(6)}>
-              <MediaPlaceholder aspectRatio="square" label="Lake" src="/videos/friends/img_1252.mp4" type="video" />
+              <MediaPlaceholder aspectRatio="square" label="Lake" alt="Video of Reid Marker at the lake with friends" src="/videos/friends/img_1252.mp4" type="video" />
             </div>
           </AnimatedSection>
         </div>
@@ -154,17 +157,18 @@ export default function PassionsSection() {
               </div>
               <div className="grid grid-cols-2 gap-4">
                 <div className="cursor-pointer group" onClick={() => setSelectedImage(7)}>
-                  <MediaPlaceholder aspectRatio="square" label="Brothers" src="/pictures/family/brothers.jpg" />
+                  <MediaPlaceholder aspectRatio="square" label="Brothers" alt="Reid Marker with his brothers Mason and Langdon" src="/pictures/family/brothers.jpg" />
                 </div>
                 <div className="cursor-pointer group" onClick={() => setSelectedImage(8)}>
                   <MediaPlaceholder
                     aspectRatio="square"
                     label="Friends"
+                    alt="Reid Marker with friends"
                     src="/pictures/friends/img_7768.jpeg"
                   />
                 </div>
                 <div className="cursor-pointer group col-span-2" onClick={() => setSelectedImage(9)}>
-                  <MediaPlaceholder aspectRatio="landscape" label="Family Gathering" src="/videos/family/23278d23-5c43-4429-9cf6-647ec4b80a7a.mp4" type="video" />
+                  <MediaPlaceholder aspectRatio="landscape" label="Family Gathering" alt="Video of Reid Marker with his family" src="/videos/family/23278d23-5c43-4429-9cf6-647ec4b80a7a.mp4" type="video" />
                 </div>
               </div>
             </div>

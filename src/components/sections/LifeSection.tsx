@@ -74,16 +74,17 @@ export default function LifeSection({ friendMedia }: LifeSectionProps) {
                 <MediaPlaceholder
                   aspectRatio="portrait"
                   label="Young Reid"
+                  alt="Young Reid Marker"
                   src="/pictures/family/young_reid.png"
                   className="col-span-1"
                 />
               </div>
               <div className="space-y-4">
                 <div className="cursor-pointer group" onClick={() => setSelectedImage(2)}>
-                  <MediaPlaceholder aspectRatio="square" label="Fishing" src="/pictures/adventures/reid_fishing.jpg" />
+                  <MediaPlaceholder aspectRatio="square" label="Fishing" alt="Reid Marker fishing" src="/pictures/adventures/reid_fishing.jpg" />
                 </div>
                 <div className="cursor-pointer group" onClick={() => setSelectedImage(3)}>
-                  <MediaPlaceholder aspectRatio="square" label="Childhood" src="/pictures/family/childhood.png" />
+                  <MediaPlaceholder aspectRatio="square" label="Childhood" alt="Reid Marker as a child" src="/pictures/family/childhood.png" />
                 </div>
               </div>
             </div>
@@ -113,16 +114,16 @@ export default function LifeSection({ friendMedia }: LifeSectionProps) {
           <AnimatedSection delay={0.2}>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="cursor-pointer group" onClick={() => setSelectedImage(4)}>
-                <MediaPlaceholder aspectRatio="square" label="Reid with Family" src="/pictures/family/img_5867.jpg" />
+                <MediaPlaceholder aspectRatio="square" label="Reid with Family" alt="Reid Marker with his family" src="/pictures/family/img_5867.jpg" />
               </div>
               <div className="cursor-pointer group" onClick={() => setSelectedImage(5)}>
-                <MediaPlaceholder aspectRatio="square" label="Family Time" src="/pictures/family/reid_and_mom.jpg" />
+                <MediaPlaceholder aspectRatio="square" label="Family Time" alt="Reid Marker with his mother Brooke" src="/pictures/family/reid_and_mom.jpg" />
               </div>
               <div className="cursor-pointer group" onClick={() => setSelectedImage(6)}>
-                <MediaPlaceholder aspectRatio="square" label="Together" src="/pictures/adventures/fishing_trip.png" />
+                <MediaPlaceholder aspectRatio="square" label="Together" alt="Reid Marker on a fishing trip" src="/pictures/adventures/fishing_trip.png" />
               </div>
               <div className="cursor-pointer group" onClick={() => setSelectedImage(7)}>
-                <MediaPlaceholder aspectRatio="square" label="Home" src="/pictures/family/home.jpg" />
+                <MediaPlaceholder aspectRatio="square" label="Home" alt="Reid Marker at home with family" src="/pictures/family/home.jpg" />
               </div>
             </div>
           </AnimatedSection>
@@ -133,23 +134,25 @@ export default function LifeSection({ friendMedia }: LifeSectionProps) {
           <AnimatedSection delay={0.1} className="order-2 lg:order-1">
             <div className="grid grid-cols-3 gap-4">
               <div className="cursor-pointer group" onClick={() => setSelectedImage(8)}>
-                <MediaPlaceholder aspectRatio="square" label="Football" src="/pictures/friends/football.jpg" />
+                <MediaPlaceholder aspectRatio="square" label="Football" alt="Reid Marker playing football at Sherando High School" src="/pictures/friends/football.jpg" />
               </div>
               <div className="cursor-pointer group" onClick={() => setSelectedImage(9)}>
                 <MediaPlaceholder
                   aspectRatio="square"
                   label={friendMedia?.label || "Friends"}
+                  alt={friendMedia?.alt || "Reid Marker with friends"}
                   src={friendMedia?.src}
                   type={friendMedia?.type || "photo"}
                 />
               </div>
               <div className="cursor-pointer group" onClick={() => setSelectedImage(10)}>
-                <MediaPlaceholder aspectRatio="square" label="School" src="/pictures/friends/school.png" />
+                <MediaPlaceholder aspectRatio="square" label="School" alt="Reid Marker at Sherando High School" src="/pictures/friends/school.png" />
               </div>
               <div className="cursor-pointer group col-span-3" onClick={() => setSelectedImage(11)}>
                 <MediaPlaceholder
                   aspectRatio="landscape"
                   label="Team Photo"
+                  alt="Reid Marker with his Sherando football team"
                   src="/pictures/friends/img_7042.jpg"
                   fit="contain"
                 />
@@ -195,8 +198,8 @@ export default function LifeSection({ friendMedia }: LifeSectionProps) {
                 Gone Too Soon
               </h3>
               <p className="text-forest-700 leading-relaxed text-lg mb-6">
-                On October 26, 2025, at just 20 years old, Reid was tragically
-                taken from us in a{" "}
+                On <time dateTime="2025-10-26">October 26, 2025</time>, at just
+                20 years old, Reid was tragically taken from us in a{" "}
                 <a
                   href="https://www.wwnytv.com/2025/10/27/town-orleans-crash-claims-life-virginia-man/"
                   target="_blank"
@@ -215,6 +218,12 @@ export default function LifeSection({ friendMedia }: LifeSectionProps) {
                 >
                   Full Article
                 </a>
+              </p>
+              <p className="text-forest-600 leading-relaxed mb-6">
+                According to the New York State Police, the 2005 Honda Accord
+                was operated by Isabella M. Keeton, 18, of La Fargeville, New
+                York, when it left Middle Road in the Town of Orleans and
+                struck a tree.
               </p>
               <p className="text-forest-700 leading-relaxed text-lg mb-6">
                 In an instant, the world lost a bright light, a son, a brother,
